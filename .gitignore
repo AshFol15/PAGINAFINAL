@@ -1,0 +1,3 @@
+# Ignorar archivos fuente de Adobe Animate y videos pesados
+*.fla
+*.mp4
