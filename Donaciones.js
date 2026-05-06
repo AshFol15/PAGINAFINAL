@@ -29,140 +29,140 @@ lib.ssMetadata = [
 
 
 
-(lib.CachedBmp_20 = function() {
+(lib.CachedBmp_85 = function() {
 	this.initialize(ss["Donaciones_atlas_3"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_19 = function() {
+(lib.CachedBmp_84 = function() {
 	this.initialize(ss["Donaciones_atlas_3"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_18 = function() {
+(lib.CachedBmp_83 = function() {
 	this.initialize(ss["Donaciones_atlas_3"]);
 	this.gotoAndStop(2);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_17 = function() {
+(lib.CachedBmp_82 = function() {
 	this.initialize(ss["Donaciones_atlas_3"]);
 	this.gotoAndStop(3);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_16 = function() {
+(lib.CachedBmp_81 = function() {
 	this.initialize(ss["Donaciones_atlas_2"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_15 = function() {
+(lib.CachedBmp_80 = function() {
 	this.initialize(ss["Donaciones_atlas_2"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_14 = function() {
+(lib.CachedBmp_79 = function() {
 	this.initialize(ss["Donaciones_atlas_2"]);
 	this.gotoAndStop(2);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_13 = function() {
+(lib.CachedBmp_78 = function() {
 	this.initialize(ss["Donaciones_atlas_2"]);
 	this.gotoAndStop(3);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_12 = function() {
+(lib.CachedBmp_77 = function() {
 	this.initialize(ss["Donaciones_atlas_3"]);
 	this.gotoAndStop(4);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_11 = function() {
+(lib.CachedBmp_76 = function() {
 	this.initialize(ss["Donaciones_atlas_3"]);
 	this.gotoAndStop(5);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_10 = function() {
+(lib.CachedBmp_75 = function() {
 	this.initialize(ss["Donaciones_atlas_3"]);
 	this.gotoAndStop(6);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_9 = function() {
+(lib.CachedBmp_74 = function() {
 	this.initialize(ss["Donaciones_atlas_3"]);
 	this.gotoAndStop(7);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_8 = function() {
+(lib.CachedBmp_73 = function() {
 	this.initialize(ss["Donaciones_atlas_3"]);
 	this.gotoAndStop(8);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_7 = function() {
+(lib.CachedBmp_72 = function() {
 	this.initialize(ss["Donaciones_atlas_3"]);
 	this.gotoAndStop(9);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_6 = function() {
+(lib.CachedBmp_71 = function() {
 	this.initialize(ss["Donaciones_atlas_3"]);
 	this.gotoAndStop(10);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_5 = function() {
+(lib.CachedBmp_70 = function() {
 	this.initialize(ss["Donaciones_atlas_3"]);
 	this.gotoAndStop(11);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_4 = function() {
+(lib.CachedBmp_69 = function() {
 	this.initialize(ss["Donaciones_atlas_3"]);
 	this.gotoAndStop(12);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_3 = function() {
+(lib.CachedBmp_68 = function() {
 	this.initialize(ss["Donaciones_atlas_3"]);
 	this.gotoAndStop(13);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_2 = function() {
+(lib.CachedBmp_67 = function() {
 	this.initialize(ss["Donaciones_atlas_3"]);
 	this.gotoAndStop(14);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1 = function() {
+(lib.CachedBmp_66 = function() {
 	this.initialize(ss["Donaciones_atlas_3"]);
 	this.gotoAndStop(15);
 }).prototype = p = new cjs.Sprite();
@@ -463,16 +463,16 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.CachedBmp_17();
+	this.instance = new lib.CachedBmp_82();
 	this.instance.setTransform(0,0,0.4507,0.4507);
 
-	this.instance_1 = new lib.CachedBmp_18();
+	this.instance_1 = new lib.CachedBmp_83();
 	this.instance_1.setTransform(0,0,0.4507,0.4507);
 
-	this.instance_2 = new lib.CachedBmp_19();
+	this.instance_2 = new lib.CachedBmp_84();
 	this.instance_2.setTransform(0,0,0.4507,0.4507);
 
-	this.instance_3 = new lib.CachedBmp_20();
+	this.instance_3 = new lib.CachedBmp_85();
 	this.instance_3.setTransform(0,0,0.4507,0.4507);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance}]}).to({state:[{t:this.instance_1}]},1).to({state:[{t:this.instance_2}]},1).to({state:[{t:this.instance_3}]},1).wait(1));
@@ -495,16 +495,16 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.CachedBmp_13();
+	this.instance = new lib.CachedBmp_78();
 	this.instance.setTransform(0,0,0.4827,0.4827);
 
-	this.instance_1 = new lib.CachedBmp_14();
+	this.instance_1 = new lib.CachedBmp_79();
 	this.instance_1.setTransform(0,0,0.4827,0.4827);
 
-	this.instance_2 = new lib.CachedBmp_15();
+	this.instance_2 = new lib.CachedBmp_80();
 	this.instance_2.setTransform(0,0,0.4827,0.4827);
 
-	this.instance_3 = new lib.CachedBmp_16();
+	this.instance_3 = new lib.CachedBmp_81();
 	this.instance_3.setTransform(0,0,0.4827,0.4827);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance}]}).to({state:[{t:this.instance_1}]},1).to({state:[{t:this.instance_2}]},1).to({state:[{t:this.instance_3}]},1).wait(1));
@@ -527,16 +527,16 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.CachedBmp_9();
+	this.instance = new lib.CachedBmp_74();
 	this.instance.setTransform(0,0,0.4507,0.4507);
 
-	this.instance_1 = new lib.CachedBmp_10();
+	this.instance_1 = new lib.CachedBmp_75();
 	this.instance_1.setTransform(0,0,0.4507,0.4507);
 
-	this.instance_2 = new lib.CachedBmp_11();
+	this.instance_2 = new lib.CachedBmp_76();
 	this.instance_2.setTransform(0,0,0.4507,0.4507);
 
-	this.instance_3 = new lib.CachedBmp_12();
+	this.instance_3 = new lib.CachedBmp_77();
 	this.instance_3.setTransform(0,0,0.4507,0.4507);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance}]}).to({state:[{t:this.instance_1}]},1).to({state:[{t:this.instance_2}]},1).to({state:[{t:this.instance_3}]},1).wait(1));
@@ -559,16 +559,16 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.CachedBmp_5();
+	this.instance = new lib.CachedBmp_70();
 	this.instance.setTransform(0,0,0.4507,0.4507);
 
-	this.instance_1 = new lib.CachedBmp_6();
+	this.instance_1 = new lib.CachedBmp_71();
 	this.instance_1.setTransform(0,0,0.4507,0.4507);
 
-	this.instance_2 = new lib.CachedBmp_7();
+	this.instance_2 = new lib.CachedBmp_72();
 	this.instance_2.setTransform(0,0,0.4507,0.4507);
 
-	this.instance_3 = new lib.CachedBmp_8();
+	this.instance_3 = new lib.CachedBmp_73();
 	this.instance_3.setTransform(0,0,0.4507,0.4507);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance}]}).to({state:[{t:this.instance_1}]},1).to({state:[{t:this.instance_2}]},1).to({state:[{t:this.instance_3}]},1).wait(1));
@@ -591,16 +591,16 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.CachedBmp_1();
+	this.instance = new lib.CachedBmp_66();
 	this.instance.setTransform(0,0,0.4905,0.4905);
 
-	this.instance_1 = new lib.CachedBmp_2();
+	this.instance_1 = new lib.CachedBmp_67();
 	this.instance_1.setTransform(0,0,0.4905,0.4905);
 
-	this.instance_2 = new lib.CachedBmp_3();
+	this.instance_2 = new lib.CachedBmp_68();
 	this.instance_2.setTransform(0,0,0.4905,0.4905);
 
-	this.instance_3 = new lib.CachedBmp_4();
+	this.instance_3 = new lib.CachedBmp_69();
 	this.instance_3.setTransform(0,0,0.4905,0.4905);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance}]}).to({state:[{t:this.instance_1}]},1).to({state:[{t:this.instance_2}]},1).to({state:[{t:this.instance_3}]},1).wait(1));
@@ -1084,11 +1084,11 @@ lib.properties = {
 	color: "#FFFFFF",
 	opacity: 1.00,
 	manifest: [
-		{src:"images/Bitmap24.png?1778019930653", id:"Bitmap24"},
-		{src:"images/Bitmap26.png?1778019930653", id:"Bitmap26"},
-		{src:"images/Donaciones_atlas_1.png?1778019930619", id:"Donaciones_atlas_1"},
-		{src:"images/Donaciones_atlas_2.png?1778019930619", id:"Donaciones_atlas_2"},
-		{src:"images/Donaciones_atlas_3.png?1778019930620", id:"Donaciones_atlas_3"}
+		{src:"images/Bitmap24.png?1778026002782", id:"Bitmap24"},
+		{src:"images/Bitmap26.png?1778026002782", id:"Bitmap26"},
+		{src:"images/Donaciones_atlas_1.png?1778026002742", id:"Donaciones_atlas_1"},
+		{src:"images/Donaciones_atlas_2.png?1778026002743", id:"Donaciones_atlas_2"},
+		{src:"images/Donaciones_atlas_3.png?1778026002743", id:"Donaciones_atlas_3"}
 	],
 	preloads: []
 };

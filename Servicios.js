@@ -3,11 +3,11 @@
 var p; // shortcut to reference prototypes
 var lib={};var ss={};var img={};
 lib.ssMetadata = [
-		{name:"Servicios_atlas_1", frames: [[515,486,498,172],[1015,522,498,172],[1515,522,498,172],[0,563,498,172],[0,227,588,160],[590,324,588,160],[901,0,597,160],[901,162,595,160],[1500,0,513,172],[1498,174,513,172],[1180,348,513,172],[0,389,513,172],[1000,696,497,172],[500,660,498,172],[1499,696,495,172],[0,737,494,172],[1695,348,315,158],[773,870,315,158],[1090,870,315,158],[1407,870,315,158],[0,0,899,225],[0,1019,713,51],[496,834,275,183]]},
-		{name:"Servicios_atlas_2", frames: [[0,1584,1376,339],[0,0,1288,394],[1378,0,668,428],[0,396,1288,394],[0,792,1288,394],[0,1188,1288,394]]},
+		{name:"Servicios_atlas_1", frames: [[0,0,1920,1080]]},
+		{name:"Servicios_atlas_2", frames: [[0,0,1920,1080]]},
 		{name:"Servicios_atlas_3", frames: [[0,0,1620,1080],[0,1082,1024,682]]},
-		{name:"Servicios_atlas_4", frames: [[0,0,1920,1080]]},
-		{name:"Servicios_atlas_5", frames: [[0,0,1920,1080]]}
+		{name:"Servicios_atlas_4", frames: [[0,1584,1376,339],[0,0,1288,394],[1378,0,668,428],[0,396,1288,394],[0,792,1288,394],[0,1188,1288,394]]},
+		{name:"Servicios_atlas_5", frames: [[515,486,498,172],[1015,522,498,172],[1515,522,498,172],[0,563,498,172],[0,227,588,160],[590,324,588,160],[901,0,597,160],[901,162,595,160],[1500,0,513,172],[1498,174,513,172],[1180,348,513,172],[0,389,513,172],[1000,696,497,172],[500,660,498,172],[1499,696,495,172],[0,737,494,172],[1695,348,315,158],[773,870,315,158],[1090,870,315,158],[1407,870,315,158],[0,0,899,225],[0,1019,713,51],[496,834,275,183]]}
 ];
 
 
@@ -31,162 +31,162 @@ lib.ssMetadata = [
 
 
 
-(lib.CachedBmp_112 = function() {
-	this.initialize(ss["Servicios_atlas_1"]);
+(lib.CachedBmp_22 = function() {
+	this.initialize(ss["Servicios_atlas_5"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_111 = function() {
-	this.initialize(ss["Servicios_atlas_1"]);
+(lib.CachedBmp_21 = function() {
+	this.initialize(ss["Servicios_atlas_5"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_110 = function() {
-	this.initialize(ss["Servicios_atlas_1"]);
+(lib.CachedBmp_20 = function() {
+	this.initialize(ss["Servicios_atlas_5"]);
 	this.gotoAndStop(2);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_109 = function() {
-	this.initialize(ss["Servicios_atlas_1"]);
+(lib.CachedBmp_19 = function() {
+	this.initialize(ss["Servicios_atlas_5"]);
 	this.gotoAndStop(3);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_108 = function() {
-	this.initialize(ss["Servicios_atlas_1"]);
+(lib.CachedBmp_18 = function() {
+	this.initialize(ss["Servicios_atlas_5"]);
 	this.gotoAndStop(4);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_107 = function() {
-	this.initialize(ss["Servicios_atlas_1"]);
+(lib.CachedBmp_17 = function() {
+	this.initialize(ss["Servicios_atlas_5"]);
 	this.gotoAndStop(5);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_106 = function() {
-	this.initialize(ss["Servicios_atlas_1"]);
+(lib.CachedBmp_16 = function() {
+	this.initialize(ss["Servicios_atlas_5"]);
 	this.gotoAndStop(6);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_105 = function() {
-	this.initialize(ss["Servicios_atlas_1"]);
+(lib.CachedBmp_15 = function() {
+	this.initialize(ss["Servicios_atlas_5"]);
 	this.gotoAndStop(7);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_104 = function() {
-	this.initialize(ss["Servicios_atlas_1"]);
+(lib.CachedBmp_14 = function() {
+	this.initialize(ss["Servicios_atlas_5"]);
 	this.gotoAndStop(8);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_103 = function() {
-	this.initialize(ss["Servicios_atlas_1"]);
+(lib.CachedBmp_13 = function() {
+	this.initialize(ss["Servicios_atlas_5"]);
 	this.gotoAndStop(9);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_102 = function() {
-	this.initialize(ss["Servicios_atlas_1"]);
+(lib.CachedBmp_12 = function() {
+	this.initialize(ss["Servicios_atlas_5"]);
 	this.gotoAndStop(10);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_101 = function() {
-	this.initialize(ss["Servicios_atlas_1"]);
+(lib.CachedBmp_11 = function() {
+	this.initialize(ss["Servicios_atlas_5"]);
 	this.gotoAndStop(11);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_100 = function() {
-	this.initialize(ss["Servicios_atlas_1"]);
+(lib.CachedBmp_10 = function() {
+	this.initialize(ss["Servicios_atlas_5"]);
 	this.gotoAndStop(12);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_99 = function() {
-	this.initialize(ss["Servicios_atlas_1"]);
+(lib.CachedBmp_9 = function() {
+	this.initialize(ss["Servicios_atlas_5"]);
 	this.gotoAndStop(13);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_98 = function() {
-	this.initialize(ss["Servicios_atlas_1"]);
+(lib.CachedBmp_8 = function() {
+	this.initialize(ss["Servicios_atlas_5"]);
 	this.gotoAndStop(14);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_97 = function() {
-	this.initialize(ss["Servicios_atlas_1"]);
+(lib.CachedBmp_7 = function() {
+	this.initialize(ss["Servicios_atlas_5"]);
 	this.gotoAndStop(15);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_96 = function() {
-	this.initialize(ss["Servicios_atlas_1"]);
+(lib.CachedBmp_6 = function() {
+	this.initialize(ss["Servicios_atlas_5"]);
 	this.gotoAndStop(16);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_95 = function() {
-	this.initialize(ss["Servicios_atlas_1"]);
+(lib.CachedBmp_5 = function() {
+	this.initialize(ss["Servicios_atlas_5"]);
 	this.gotoAndStop(17);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_94 = function() {
-	this.initialize(ss["Servicios_atlas_1"]);
+(lib.CachedBmp_4 = function() {
+	this.initialize(ss["Servicios_atlas_5"]);
 	this.gotoAndStop(18);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_93 = function() {
-	this.initialize(ss["Servicios_atlas_1"]);
+(lib.CachedBmp_3 = function() {
+	this.initialize(ss["Servicios_atlas_5"]);
 	this.gotoAndStop(19);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_92 = function() {
-	this.initialize(ss["Servicios_atlas_1"]);
+(lib.CachedBmp_2 = function() {
+	this.initialize(ss["Servicios_atlas_5"]);
 	this.gotoAndStop(20);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_91 = function() {
-	this.initialize(ss["Servicios_atlas_1"]);
+(lib.CachedBmp_1 = function() {
+	this.initialize(ss["Servicios_atlas_5"]);
 	this.gotoAndStop(21);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Bitmap10 = function() {
-	this.initialize(ss["Servicios_atlas_2"]);
+	this.initialize(ss["Servicios_atlas_4"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
@@ -200,56 +200,56 @@ lib.ssMetadata = [
 
 
 (lib.Bitmap15copy = function() {
-	this.initialize(ss["Servicios_atlas_2"]);
+	this.initialize(ss["Servicios_atlas_4"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Bitmap16 = function() {
-	this.initialize(ss["Servicios_atlas_2"]);
+	this.initialize(ss["Servicios_atlas_4"]);
 	this.gotoAndStop(2);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Bitmap17 = function() {
-	this.initialize(ss["Servicios_atlas_2"]);
+	this.initialize(ss["Servicios_atlas_4"]);
 	this.gotoAndStop(3);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Bitmap18 = function() {
-	this.initialize(ss["Servicios_atlas_2"]);
+	this.initialize(ss["Servicios_atlas_4"]);
 	this.gotoAndStop(4);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Bitmap19 = function() {
-	this.initialize(ss["Servicios_atlas_2"]);
+	this.initialize(ss["Servicios_atlas_4"]);
 	this.gotoAndStop(5);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Bitmap20 = function() {
-	this.initialize(ss["Servicios_atlas_1"]);
+	this.initialize(ss["Servicios_atlas_5"]);
 	this.gotoAndStop(22);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Bitmap21 = function() {
-	this.initialize(ss["Servicios_atlas_5"]);
+	this.initialize(ss["Servicios_atlas_1"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Bitmap23 = function() {
-	this.initialize(ss["Servicios_atlas_4"]);
+	this.initialize(ss["Servicios_atlas_2"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
@@ -537,16 +537,16 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.CachedBmp_109();
+	this.instance = new lib.CachedBmp_19();
 	this.instance.setTransform(0,0,0.4507,0.4507);
 
-	this.instance_1 = new lib.CachedBmp_110();
+	this.instance_1 = new lib.CachedBmp_20();
 	this.instance_1.setTransform(0,0,0.4507,0.4507);
 
-	this.instance_2 = new lib.CachedBmp_111();
+	this.instance_2 = new lib.CachedBmp_21();
 	this.instance_2.setTransform(0,0,0.4507,0.4507);
 
-	this.instance_3 = new lib.CachedBmp_112();
+	this.instance_3 = new lib.CachedBmp_22();
 	this.instance_3.setTransform(0,0,0.4507,0.4507);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance}]}).to({state:[{t:this.instance_1}]},1).to({state:[{t:this.instance_2}]},1).to({state:[{t:this.instance_3}]},1).wait(1));
@@ -569,16 +569,16 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.CachedBmp_105();
+	this.instance = new lib.CachedBmp_15();
 	this.instance.setTransform(0,0,0.4827,0.4827);
 
-	this.instance_1 = new lib.CachedBmp_106();
+	this.instance_1 = new lib.CachedBmp_16();
 	this.instance_1.setTransform(0,0,0.4827,0.4827);
 
-	this.instance_2 = new lib.CachedBmp_107();
+	this.instance_2 = new lib.CachedBmp_17();
 	this.instance_2.setTransform(0,0,0.4827,0.4827);
 
-	this.instance_3 = new lib.CachedBmp_108();
+	this.instance_3 = new lib.CachedBmp_18();
 	this.instance_3.setTransform(0,0,0.4827,0.4827);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance}]}).to({state:[{t:this.instance_1}]},1).to({state:[{t:this.instance_2}]},1).to({state:[{t:this.instance_3}]},1).wait(1));
@@ -601,16 +601,16 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.CachedBmp_101();
+	this.instance = new lib.CachedBmp_11();
 	this.instance.setTransform(0,0,0.4507,0.4507);
 
-	this.instance_1 = new lib.CachedBmp_102();
+	this.instance_1 = new lib.CachedBmp_12();
 	this.instance_1.setTransform(0,0,0.4507,0.4507);
 
-	this.instance_2 = new lib.CachedBmp_103();
+	this.instance_2 = new lib.CachedBmp_13();
 	this.instance_2.setTransform(0,0,0.4507,0.4507);
 
-	this.instance_3 = new lib.CachedBmp_104();
+	this.instance_3 = new lib.CachedBmp_14();
 	this.instance_3.setTransform(0,0,0.4507,0.4507);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance}]}).to({state:[{t:this.instance_1}]},1).to({state:[{t:this.instance_2}]},1).to({state:[{t:this.instance_3}]},1).wait(1));
@@ -633,16 +633,16 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.CachedBmp_97();
+	this.instance = new lib.CachedBmp_7();
 	this.instance.setTransform(0,0,0.4507,0.4507);
 
-	this.instance_1 = new lib.CachedBmp_98();
+	this.instance_1 = new lib.CachedBmp_8();
 	this.instance_1.setTransform(0,0,0.4507,0.4507);
 
-	this.instance_2 = new lib.CachedBmp_99();
+	this.instance_2 = new lib.CachedBmp_9();
 	this.instance_2.setTransform(0,0,0.4507,0.4507);
 
-	this.instance_3 = new lib.CachedBmp_100();
+	this.instance_3 = new lib.CachedBmp_10();
 	this.instance_3.setTransform(0,0,0.4507,0.4507);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance}]}).to({state:[{t:this.instance_1}]},1).to({state:[{t:this.instance_2}]},1).to({state:[{t:this.instance_3}]},1).wait(1));
@@ -665,16 +665,16 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.CachedBmp_93();
+	this.instance = new lib.CachedBmp_3();
 	this.instance.setTransform(0,0,0.4905,0.4905);
 
-	this.instance_1 = new lib.CachedBmp_94();
+	this.instance_1 = new lib.CachedBmp_4();
 	this.instance_1.setTransform(0,0,0.4905,0.4905);
 
-	this.instance_2 = new lib.CachedBmp_95();
+	this.instance_2 = new lib.CachedBmp_5();
 	this.instance_2.setTransform(0,0,0.4905,0.4905);
 
-	this.instance_3 = new lib.CachedBmp_96();
+	this.instance_3 = new lib.CachedBmp_6();
 	this.instance_3.setTransform(0,0,0.4905,0.4905);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance}]}).to({state:[{t:this.instance_1}]},1).to({state:[{t:this.instance_2}]},1).to({state:[{t:this.instance_3}]},1).wait(1));
@@ -1354,10 +1354,10 @@ if (reversed == null) { reversed = false; }
 	this.instance_5.setTransform(285.55,647.65,1,1,0,0,0,228.1,112.9);
 	new cjs.ButtonHelper(this.instance_5, 0, 1, 2, false, new lib.Symbol18(), 3);
 
-	this.instance_6 = new lib.CachedBmp_92();
+	this.instance_6 = new lib.CachedBmp_2();
 	this.instance_6.setTransform(872.05,197.65,0.5,0.5);
 
-	this.instance_7 = new lib.CachedBmp_91();
+	this.instance_7 = new lib.CachedBmp_1();
 	this.instance_7.setTransform(799.65,309.95,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_7},{t:this.instance_6},{t:this.instance_5},{t:this.text_3},{t:this.text_2},{t:this.text_1},{t:this.text},{t:this.instance_4},{t:this.instance_3},{t:this.instance_2}]}).wait(1));
@@ -1375,11 +1375,11 @@ lib.properties = {
 	color: "#FFF1F0",
 	opacity: 1.00,
 	manifest: [
-		{src:"images/Servicios_atlas_1.png?1778018204690", id:"Servicios_atlas_1"},
-		{src:"images/Servicios_atlas_2.png?1778018204690", id:"Servicios_atlas_2"},
-		{src:"images/Servicios_atlas_3.png?1778018204691", id:"Servicios_atlas_3"},
-		{src:"images/Servicios_atlas_4.png?1778018204691", id:"Servicios_atlas_4"},
-		{src:"images/Servicios_atlas_5.png?1778018204691", id:"Servicios_atlas_5"}
+		{src:"images/Servicios_atlas_1.png?1778025835878", id:"Servicios_atlas_1"},
+		{src:"images/Servicios_atlas_2.png?1778025835878", id:"Servicios_atlas_2"},
+		{src:"images/Servicios_atlas_3.png?1778025835878", id:"Servicios_atlas_3"},
+		{src:"images/Servicios_atlas_4.png?1778025835878", id:"Servicios_atlas_4"},
+		{src:"images/Servicios_atlas_5.png?1778025835879", id:"Servicios_atlas_5"}
 	],
 	preloads: []
 };
